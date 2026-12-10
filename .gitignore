@@ -1,0 +1,9 @@
+# Ready-to-use image and compiled binaries
+dist/
+*.iso
+
+# Model weights (downloaded by the user according to the instructions in the README)
+assets/models/*.gguf
+
+# Temporary folders and logs
+*.log
