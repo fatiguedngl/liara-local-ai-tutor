@@ -1,4 +1,4 @@
-# Liara — Offline Sovereign AI Live USB (llama.cpp + sqlite-vec)
+<img width="1280" height="960" alt="photo_5242245247243330355_y" src="https://github.com/user-attachments/assets/64ff04e2-b334-4649-9a08-b2aec60eb687" /># Liara — Offline Sovereign AI Live USB (llama.cpp + sqlite-vec)
 
 > **⚠️ MEDICAL & SAFETY DISCLAIMER:** This project is a technical proof-of-concept built to demonstrate offline RAG and quantized LLM inference on legacy hardware. **Do NOT use this software for real medical emergencies, diagnosis, or treatment.** Always contact professional emergency services.
 
@@ -85,6 +85,35 @@ During testing, querying `"how to remove a tick"` initially caused the 1B model 
 | **Generation Speed** | `20.09 tok/s` (`9.41–20.09` range) | `26.59 tok/s` (`26.59–26.92` range) | `0.31 tok/s` (`0.30–0.31` range) |
 
 ### Benchmark Screenshots
+
+#### Legacy Netbook (Intel Celeron N2815)
+<img width="1280" height="960" alt="photo_5242245247243330363_y" src="https://github.com/user-attachments/assets/c29bfa85-2c03-47e3-95ec-fe43ed88b02d" />
+<img width="1280" height="960" alt="photo_5242245247243330362_y" src="https://github.com/user-attachments/assets/dd47a591-0320-4a68-9b49-85ed9b5e946e" />
+
+<img width="1280" height="960" alt="photo_5242245247243330361_y" src="https://github.com/user-attachments/assets/7d3e975c-6f39-4b0a-874d-f334c2e94350" />
+<img width="1280" height="960" alt="photo_5242245247243330360_y" src="https://github.com/user-attachments/assets/5d5d0874-38b4-4678-a8ce-937bb59d9688" />
+<img width="1280" height="960" alt="photo_5242245247243330359_y" src="https://github.com/user-attachments/assets/3459f8e6-16b6-4130-96da-42649d9b6cfd" />
+<img width="1280" height="960" alt="photo_5242245247243330358_y" src="https://github.com/user-attachments/assets/1796baba-1433-453f-be64-0f9dcdaf2573" />
+
+<img width="1280" height="960" alt="photo_5242245247243330356_y" src="https://github.com/user-attachments/assets/978b3cc3-c5a0-4bf9-a463-f9703056732b" /><img width="1280" height="960" alt="photo_5242245247243330357_y" src="https://github.com/user-attachments/assets/10bee329-3209-477e-a170-f55e4aad22a6" />
+
+
+<img width="1280" height="960" alt="photo_5242245247243330354_y" src="https://github.com/user-attachments/assets/56ce7980-7b93-430f-ba73-0142ec59af0d" />
+
+#### Mid-Range Laptop (Ryzen 5 3500U)
+
+<img width="1032" height="774" alt="photo_5222351508484074856_y" src="https://github.com/user-attachments/assets/01b904d8-87b0-4bfe-bb6e-521aa8e1f5ab" />
+<img width="1032" height="774" alt="photo_5222351508484074855_y" src="https://github.com/user-attachments/assets/5a93ce32-4ec8-4e86-a6d4-0f9c3af579a8" />
+<img width="1032" height="774" alt="photo_5222351508484074854_y" src="https://github.com/user-attachments/assets/bd0c8851-7356-4fdf-aa23-c0785fe839d8" />
+
+
+#### Modern Laptop (Ryzen 7 260, Battery)
+
+<img width="1280" height="960" alt="photo_5230996337053083813_y" src="https://github.com/user-attachments/assets/2a20d442-cd18-4a74-a297-895a84ad07b0" />
+<img width="1280" height="960" alt="photo_5230996337053083814_y" src="https://github.com/user-attachments/assets/fdda6fda-6115-49a1-ad7a-fc2084576a76" />
+<img width="1280" height="960" alt="photo_5230996337053083816_y" src="https://github.com/user-attachments/assets/d36da0a4-5982-48ad-883e-fd8977dfcdc9" />
+<img width="960" height="1280" alt="photo_5230996337053083815_y" src="https://github.com/user-attachments/assets/e5eaec21-c10e-484d-a407-8e70412b2131" />
+
 
 ## License
 
