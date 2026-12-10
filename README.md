@@ -2,6 +2,8 @@
 
 > **⚠️ MEDICAL & SAFETY DISCLAIMER:** This project is a technical proof-of-concept built to demonstrate offline RAG and quantized LLM inference on legacy hardware. **Do NOT use this software for real medical emergencies, diagnosis, or treatment.** Always contact professional emergency services.
 
+<img width="500" height="500" alt="fgdgdfgjpg" src="https://github.com/user-attachments/assets/26ab409e-bef2-4b9b-8cfb-cd3d57fe63a1" />
+
 A bootable, offline-first Debian Live ISO running a 4-bit quantized LLM (`Falcon3-1B-Instruct`) and vector RAG (`sqlite-vec` + `bge-small-en-v1.5`) completely on CPU without internet access or discrete GPUs.
 
 ## Architecture & Engineering Decisions
