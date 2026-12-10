@@ -1,4 +1,4 @@
-<img width="1280" height="960" alt="photo_5242245247243330355_y" src="https://github.com/user-attachments/assets/64ff04e2-b334-4649-9a08-b2aec60eb687" /># Liara — Offline Sovereign AI Live USB (llama.cpp + sqlite-vec)
+# Liara — Offline Sovereign AI Live USB (llama.cpp + sqlite-vec)
 
 > **⚠️ MEDICAL & SAFETY DISCLAIMER:** This project is a technical proof-of-concept built to demonstrate offline RAG and quantized LLM inference on legacy hardware. **Do NOT use this software for real medical emergencies, diagnosis, or treatment.** Always contact professional emergency services.
 
